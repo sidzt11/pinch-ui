@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-obsidian: #0E0D0C;
+  --bg-chassis: #171513;
+  --bg-well: #090807;
+  --ink-bone: #F4EFE6;
+  --ink-ash: #9C9488;
+  --ink-muted: #5E5850;
+  --line-hair: #2B2724;
+  --signal-vermilion: #FF4D1C;
+  --signal-volt: #D4FF3F;
+  --signal-brass: #E3B341;
+  --signal-crimson: #E11D48;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-obsidian);
+  color: var(--ink-bone);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.chassis-panel {
+  background-color: var(--bg-chassis);
+  border: 1px solid var(--line-hair);
+  border-radius: 2px;
+}
+
+.well-panel {
+  background-color: var(--bg-well);
+  border: 1px solid var(--line-hair);
+  border-radius: 2px;
+}
+
+/* Custom Sleek Warm Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-well);
+}
+::-webkit-scrollbar-thumb {
+  background: #35302C;
+  border-radius: 1px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--signal-vermilion);
+}
+
+/* Precision Rectangular Caliper Range Input */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  background: var(--bg-well);
+  border: 1px solid var(--line-hair);
+  border-radius: 1px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 22px;
+  border-radius: 1px;
+  background: var(--signal-vermilion);
+  border: 1px solid var(--ink-bone);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+  cursor: ew-resize;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scaleY(1.08);
+  background: #FF6236;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 12px;
+  height: 22px;
+  border-radius: 1px;
+  background: var(--signal-vermilion);
+  border: 1px solid var(--ink-bone);
+  cursor: ew-resize;
+}
